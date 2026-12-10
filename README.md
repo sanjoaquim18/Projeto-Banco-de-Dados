@@ -1,8 +1,11 @@
 # Modelagem Dimensional entre Bancos de Dados (Produção × Homologação)
 
 **Disciplina:** Banco de Dados 2
+
 **Professor:** Wuldson Franco
+
 **Período:** 3º período
+
 **Alunos:** Sandro Joaquim e Danilo Medeiros
 
 
