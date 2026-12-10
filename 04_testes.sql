@@ -44,7 +44,7 @@ JOIN dim_produto p ON f.sk_produto = p.sk_produto
 JOIN dim_tempo   t ON f.sk_tempo   = t.sk_tempo
 ORDER BY f.id_fato;
 
--- Conferência rápida (esperado: clientes=3, produtos=3, tempo=1, fatos=3)
+-- Conferência rápida
 SELECT (SELECT COUNT(*) FROM dim_cliente) AS clientes,
        (SELECT COUNT(*) FROM dim_produto) AS produtos,
        (SELECT COUNT(*) FROM dim_tempo)   AS datas,

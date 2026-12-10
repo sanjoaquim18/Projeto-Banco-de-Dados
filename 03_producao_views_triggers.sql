@@ -41,7 +41,6 @@ CREATE USER MAPPING FOR CURRENT_USER
     SERVER server_homologacao
     OPTIONS (user 'postgres', password '1234');
 
--- 2.1 SCHEMA DE LEITURA: espelho completo da homologação (usado em SELECTs)
 CREATE SCHEMA fdw_homologacao;
 IMPORT FOREIGN SCHEMA public FROM SERVER server_homologacao INTO fdw_homologacao;
 
